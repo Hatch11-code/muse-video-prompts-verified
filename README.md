@@ -21,7 +21,7 @@ AI動画生成プロンプト集 [apimodels/muse-video-prompts](https://github.c
 
 ## MV179：大阪風の商店街・黄昏の追跡ショット
 
-![MV179 生成結果](images/MV179.jpg)
+![MV179 生成結果](MV179.jpg)
 
 - 原作者：@Super_Nius（https://x.com/Super_Nius）
 - 元の投稿：https://x.com/Super_Nius/status/2112961487107149929
@@ -41,7 +41,7 @@ AI動画生成プロンプト集 [apimodels/muse-video-prompts](https://github.c
 
 ## MV174：江南の銀杏並木・晩秋
 
-![MV174 生成結果](images/MV174.jpg)
+![MV174 生成結果](MV174.jpg)
 
 - 原作者：@RockTheWind（https://x.com/RockTheWind）
 - 元の投稿：https://x.com/RockTheWind/status/2116498141826662402
@@ -67,7 +67,7 @@ AI動画生成プロンプト集 [apimodels/muse-video-prompts](https://github.c
 
 ## MV169：チベットの古い町と黒いヤク
 
-![MV169 生成結果](images/MV169.jpg)
+![MV169 生成結果](MV169.jpg)
 
 - 原作者：@leaf_sanren（https://x.com/leaf_sanren）
 - 元の投稿：https://x.com/leaf_sanren/status/2115780679669858611
@@ -86,9 +86,9 @@ AI動画生成プロンプト集 [apimodels/muse-video-prompts](https://github.c
 
 ## MV153：海辺の坂道を自転車で下る日常系アニメ
 
-![MV153 生成結果](images/MV153.jpg)
+![MV153 生成結果](MV153.jpg)
 
-![MV153 実写版](images/MV153-live.jpg)
+![MV153 実写版](MV153-live.jpg)
 
 - 原作者：@Polaksky（https://x.com/Polaksky）
 - 元の投稿：https://x.com/Polaksky/status/2112540091663155515
@@ -107,7 +107,7 @@ AI動画生成プロンプト集 [apimodels/muse-video-prompts](https://github.c
 
 ## MV157：翡翠の洞窟と光る錦鯉の泉
 
-![MV157 生成結果](images/MV157.jpg)
+![MV157 生成結果](MV157.jpg)
 
 - 原作者：@hanagekkou（https://x.com/hanagekkou）
 - 元の投稿：https://x.com/hanagekkou/status/2115708607497138599
