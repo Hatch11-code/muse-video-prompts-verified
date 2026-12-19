@@ -1,36 +1,38 @@
-# muse-video-prompts 検証済みカタログ（日本語）
+# muse-video-prompts: Verified Catalog
 
-AI動画生成プロンプト集 [apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts) の中から、**実際に生成して結果を検証したものだけ**を集めた日本語カタログです。成功例だけでなく、生成できなかった失敗例もそのまま載せています。
+English · [日本語](README.ja.md)
 
-- 検証環境：Muse 内蔵の動画生成（単条10秒まで）
-- 検証方法：生成 → フレーム抽出で出来栄えを確認 → 採用可否を記録
-- 動画本体は TikTok [@mugi_ai_lab](https://www.tiktok.com/@mugi_ai_lab) / Instagram [@mugi.muse_lab](https://www.instagram.com/mugi.muse_lab) に投稿しています
+From the AI video prompt collection [apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts), this catalog collects **only the prompts that were actually generated and checked**. Failures are kept too, not just successes.
 
-## 収録プロンプト
+- Environment: Muse's built-in video generation (up to 10 seconds per clip)
+- Method: generate → check the result by extracting frames → record whether it works
+- The videos are posted on TikTok [@mugi_ai_lab](https://www.tiktok.com/@mugi_ai_lab) / Instagram [@mugi.muse_lab](https://www.instagram.com/mugi.muse_lab)
 
-| ID | タイトル | 作者 | 検証結果 |
+## Prompts
+
+| ID | Title | Author | Result |
 |---|---|---|---|
-| MV179 | 大阪風の商店街・黄昏の追跡ショット | @Super_Nius | 生成成功 |
-| MV174 | 江南の銀杏並木・晩秋 | @RockTheWind | 生成成功 |
-| MV169 | チベットの古い町と黒いヤク | @leaf_sanren | 生成成功 |
-| MV153 | 海辺の坂道を自転車で下る日常系アニメ | @Polaksky | 生成成功（アニメ版・実写版の2種類） |
-| MV157 | 翡翠の洞窟と光る錦鯉の泉 | @hanagekkou | 生成成功 |
-| MV152 | ゴッホ《星月夜》のアニメーション | @voidJan | 生成失敗（重要な失敗例） |
+| MV179 | Osaka-style shopping street, tracking shot at dusk | @Super_Nius | Success |
+| MV174 | Ginkgo avenue in a Jiangnan town, late autumn | @RockTheWind | Success |
+| MV169 | Old Tibetan town and a black yak | @leaf_sanren | Success |
+| MV153 | Slice-of-life anime: cycling down a seaside slope | @Polaksky | Success (anime and live-action versions) |
+| MV157 | Jade cavern and a spring of glowing koi | @hanagekkou | Success |
+| MV152 | Van Gogh's *The Starry Night* animated | @voidJan | Failed (an instructive failure) |
 
 ---
 
-## MV179：大阪風の商店街・黄昏の追跡ショット
+## MV179: Osaka-style shopping street, tracking shot at dusk
 
-![MV179 生成結果](MV179.jpg)
+![MV179 result](MV179.jpg)
 
-- 原作者：@Super_Nius（https://x.com/Super_Nius）
-- 元の投稿：https://x.com/Super_Nius/status/2112961487107149929
-- カタログ：https://apimodels.app/muse-video-prompts/cinematic-story#prompt-cmw1k9xij005b7qxcc5eg7f4h
-- カテゴリ：Cinematic and story
-- 検証日：2026-12-05 ／ 結果：**生成成功**
-- メモ：縦型（720×1280）・10秒で生成。振り向いて笑う動きまで自然。商店街の看板類の再現度が高い。
+- Original author: @Super_Nius (https://x.com/Super_Nius)
+- Original post: https://x.com/Super_Nius/status/2112961487107149929
+- Catalog: https://apimodels.app/muse-video-prompts/cinematic-story#prompt-cmw1k9xij005b7qxcc5eg7f4h
+- Category: Cinematic and story
+- Verified: 2026-12-05 / Result: **Success**
+- Notes: Generated vertical (720×1280), 10 seconds. Even the turn-and-smile looks natural, and the shop signs are reproduced well.
 
-プロンプト全文：
+Full prompt:
 
 ```text
 黄昏时分的日本大阪风商业街，一位二十多岁的东亚女生走在人流中：深棕色长发扎成低马尾，穿米色风衣（腰间系带、后背有挡风片），脖子上围着米黑格纹拼棕色印花的围巾。镜头从她身后中景平稳跟拍，她匀速向前走，长发和风衣下摆随步伐轻轻摆动；街道左侧是电车轨道，一辆红白相间的电车缓缓驶过，右侧是鳞次栉比的小店：章鱼烧店、居酒屋挂着红色灯笼，红白配色的醒目招牌、SALE立牌、自动售货机、电线杆和纵横交错的电线，行人擦肩而过、各自忙碌不看镜头。走到一半，她缓缓回头看向镜头（先动肩膀再转头，马尾轻轻甩起），露出浅浅的微笑；镜头顺势缓缓推近成面部特写，她的笑容逐渐放大，最后开怀大笑，眼睛弯成月牙，几缕发丝被微风吹过脸颊。光线是黄昏暖金色，柔和侧逆光，轻微胶片颗粒，暖调干净通透，皮肤保留自然质感，背景人流虚化。一镜到底的云台稳定跟拍，只做一个连续运镜：跟拍+缓推。表情渐变自然：平静→浅笑→开怀大笑，动作链单一连贯。
@@ -39,18 +41,18 @@ AI動画生成プロンプト集 [apimodels/muse-video-prompts](https://github.c
 
 ---
 
-## MV174：江南の銀杏並木・晩秋
+## MV174: Ginkgo avenue in a Jiangnan town, late autumn
 
-![MV174 生成結果](MV174.jpg)
+![MV174 result](MV174.jpg)
 
-- 原作者：@RockTheWind（https://x.com/RockTheWind）
-- 元の投稿：https://x.com/RockTheWind/status/2116498141826662402
-- カタログ：https://apimodels.app/muse-video-prompts/documentary-landscape#prompt-cmw1k9wyn00567qxc38ti9r7o
-- カテゴリ：Documentary and landscape
-- 検証日：2026-12-05 ／ 結果：**生成成功**
-- メモ：カタログ指定は4:3だが、縦型（720×1280）・10秒でも生成できた。銀杏並木の光と生活感のある街並みが再現された。
+- Original author: @RockTheWind (https://x.com/RockTheWind)
+- Original post: https://x.com/RockTheWind/status/2116498141826662402
+- Catalog: https://apimodels.app/muse-video-prompts/documentary-landscape#prompt-cmw1k9wyn00567qxc38ti9r7o
+- Category: Documentary and landscape
+- Verified: 2026-12-05 / Result: **Success**
+- Notes: The catalog specifies 4:3, but it also worked vertical (720×1280), 10 seconds. The light through the ginkgo trees and the lived-in streets came through.
 
-プロンプト全文：
+Full prompt:
 
 ```text
 生成一段10秒的写实电影感视频，4:3画幅，正常速度，自然连贯的长镜头。
@@ -65,18 +67,18 @@ AI動画生成プロンプト集 [apimodels/muse-video-prompts](https://github.c
 
 ---
 
-## MV169：チベットの古い町と黒いヤク
+## MV169: Old Tibetan town and a black yak
 
-![MV169 生成結果](MV169.jpg)
+![MV169 result](MV169.jpg)
 
-- 原作者：@leaf_sanren（https://x.com/leaf_sanren）
-- 元の投稿：https://x.com/leaf_sanren/status/2115780679669858611
-- カタログ：https://apimodels.app/muse-video-prompts/documentary-landscape#prompt-cmw1k9wep00517qxco4vsdbmh
-- カテゴリ：Documentary and landscape
-- 検証日：2026-12-05 ／ 結果：**生成成功**
-- メモ：縦型（720×1280）・10秒で生成。雪山と古鎮、黒いヤクの質感がドキュメンタリー調に仕上がった。
+- Original author: @leaf_sanren (https://x.com/leaf_sanren)
+- Original post: https://x.com/leaf_sanren/status/2115780679669858611
+- Catalog: https://apimodels.app/muse-video-prompts/documentary-landscape#prompt-cmw1k9wep00517qxco4vsdbmh
+- Category: Documentary and landscape
+- Verified: 2026-12-05 / Result: **Success**
+- Notes: Generated vertical (720×1280), 10 seconds. The snowy peaks, the old town and the black yak's texture came out documentary-like.
 
-プロンプト全文：
+Full prompt:
 
 ```text
 藏区小镇古道与黑牦牛：藏区高原古镇依山而建的石板坡道，两侧是斑驳沧桑的藏式白墙平房与深色木质彩绘门窗，屋顶悬挂的彩色风马旗在微风中轻微飘动。远景是阴云笼罩下的险峻高耸雪山山峰。中景一名身穿传统深褐色藏袍的藏民缓步向石板路深处走去，背对镜头；近景右侧一头体型壮硕、毛色浓密的黑牦牛甩着尾巴慢步漫游。慢速手持摄影机缓步前移跟拍，带有自然呼吸感微颤。真实高原阴天漫射光，冷灰调色，空气中充满真实微尘与古道石板漫反射。16:9横屏，10秒，一镜到底，严禁艳俗高光与AI塑料平滑感，超写实纪录片质感。
@@ -84,20 +86,20 @@ AI動画生成プロンプト集 [apimodels/muse-video-prompts](https://github.c
 
 ---
 
-## MV153：海辺の坂道を自転車で下る日常系アニメ
+## MV153: Slice-of-life anime: cycling down a seaside slope
 
-![MV153 生成結果](MV153.jpg)
+![MV153 result](MV153.jpg)
 
-![MV153 実写版](MV153-live.jpg)
+![MV153 live-action version](MV153-live.jpg)
 
-- 原作者：@Polaksky（https://x.com/Polaksky）
-- 元の投稿：https://x.com/Polaksky/status/2112540091663155515
-- カタログ：https://apimodels.app/muse-video-prompts/fantasy-animation#prompt-cmw1k9uil004l7qxciw9gip6i
-- カテゴリ：Fantasy, animation and CG
-- 検証日：2026-11-28 ／ 結果：**生成成功（アニメ版・実写版の2種類）**
-- メモ：アニメ版は日常系の質感がよく出た。同じプロンプトで実写版も生成でき、後ろ姿・引きの画作りで顔の崩れを回避できた。
+- Original author: @Polaksky (https://x.com/Polaksky)
+- Original post: https://x.com/Polaksky/status/2112540091663155515
+- Catalog: https://apimodels.app/muse-video-prompts/fantasy-animation#prompt-cmw1k9uil004l7qxciw9gip6i
+- Category: Fantasy, animation and CG
+- Verified: 2026-11-28 / Result: **Success (anime and live-action versions)**
+- Notes: The anime version captures the slice-of-life feel well. The same prompt also produced a live-action version; shooting from behind and wide avoided face distortion.
 
-プロンプト全文：
+Full prompt:
 
 ```text
 请制作一段唯美的日常系动漫短片：一位女学生在日落时骑着自行车从海边陡坡下行，特写她的微笑；随后她在铁路道口等候，一列小火车从闪着光的夏日云层下驶过。配上蝉鸣、车铃声与柔和的钢琴旋律。
@@ -105,18 +107,18 @@ AI動画生成プロンプト集 [apimodels/muse-video-prompts](https://github.c
 
 ---
 
-## MV157：翡翠の洞窟と光る錦鯉の泉
+## MV157: Jade cavern and a spring of glowing koi
 
-![MV157 生成結果](MV157.jpg)
+![MV157 result](MV157.jpg)
 
-- 原作者：@hanagekkou（https://x.com/hanagekkou）
-- 元の投稿：https://x.com/hanagekkou/status/2115708607497138599
-- カタログ：https://apimodels.app/muse-video-prompts/fantasy-animation#prompt-cmw1k9uyu004p7qxcs05cj74z
-- カテゴリ：Fantasy, animation and CG
-- 検証日：2026-11-28 ／ 結果：**生成成功**
-- メモ：光る錦鯉と洞窟の質感が安定して出た。長文の英語プロンプトでも破綻しにくい例。
+- Original author: @hanagekkou (https://x.com/hanagekkou)
+- Original post: https://x.com/hanagekkou/status/2115708607497138599
+- Catalog: https://apimodels.app/muse-video-prompts/fantasy-animation#prompt-cmw1k9uyu004p7qxcs05cj74z
+- Category: Fantasy, animation and CG
+- Verified: 2026-11-28 / Result: **Success**
+- Notes: The glowing koi and the cavern texture came out consistently. A long English prompt that holds together well.
 
-プロンプト全文：
+Full prompt:
 
 ```text
 「In a single wide-angle shot, the camera moves slowly and smoothly through an emerald-hued cavern filled with floating, luminous particles, approaching the surface of a pristine spring. Beneath the water, pink, light blue, and pale purple koi swim gracefully, their scales shimmering with dancing reflections. The camera glides just above the water’s surface—shifting focus between droplets in the foreground and the rugged rock faces—revealing the depth of the cavern. A blend of blue-green light and soft purple shadows creates an atmosphere of ethereal tranquility, bathed in a dreamlike, cinematic color palette. Aspect ratio: 16:9. Please create a 10-second video.」
@@ -124,16 +126,16 @@ AI動画生成プロンプト集 [apimodels/muse-video-prompts](https://github.c
 
 ---
 
-## MV152：ゴッホ《星月夜》のアニメーション
+## MV152: Van Gogh's *The Starry Night* animated
 
-- 原作者：@voidJan（https://x.com/voidJan）
-- 元の投稿：https://x.com/voidJan/status/2108198418728595864
-- カタログ：https://apimodels.app/muse-video-prompts/fantasy-animation#prompt-cmw1k9uel004k7qxcghcflgst
-- カテゴリ：Fantasy, animation and CG
-- 検証日：2026-11-28 ／ 結果：**生成失敗（重要な失敗例）**
-- メモ：同じ条件で生成できなかった。油画の厚塗り質感を動画化する指定が難しい例として記録する。
+- Original author: @voidJan (https://x.com/voidJan)
+- Original post: https://x.com/voidJan/status/2108198418728595864
+- Catalog: https://apimodels.app/muse-video-prompts/fantasy-animation#prompt-cmw1k9uel004k7qxcghcflgst
+- Category: Fantasy, animation and CG
+- Verified: 2026-11-28 / Result: **Failed (an instructive failure)**
+- Notes: Could not be generated under the same conditions. Recorded as an example of how hard it is to animate thick impasto oil-paint texture.
 
-プロンプト全文：
+Full prompt:
 
 ```text
 梵高《星月夜》油画风格，厚涂笔触清晰可见，笔触随画面流动，钴蓝与群青为主色调，铬黄星光与暖黄窗灯点缀，漩涡状夜空，后印象派，画布质感，电影级光影
@@ -141,8 +143,8 @@ AI動画生成プロンプト集 [apimodels/muse-video-prompts](https://github.c
 
 ---
 
-## ライセンスと出典
+## License and sources
 
-各プロンプトの著作権は原作者に帰属し、出典カタログ（apimodels/muse-video-prompts）のライセンス **CC BY 4.0** に従って、作者名・出典を明記して収録しています。このリポジトリの検証メモ・構成も CC BY 4.0 で公開します。利用する場合は原作者へのクレジットを入れてください。
+Each prompt's copyright belongs to its original author. They are included with the author's name and source, under the source catalog's (apimodels/muse-video-prompts) **CC BY 4.0** license. The verification notes and structure of this repository are also published under CC BY 4.0. Please credit the original authors when you use them.
 
-検証と編集：symptom（[@Hatch11-code](https://github.com/Hatch11-code)）
+Verified and edited by symptom ([@Hatch11-code](https://github.com/Hatch11-code))
