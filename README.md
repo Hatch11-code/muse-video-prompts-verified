@@ -6,7 +6,7 @@ From the AI video prompt collection [apimodels/muse-video-prompts](https://githu
 
 - Environment: Muse's built-in video generation (up to 10 seconds per clip)
 - Method: generate → check the result by extracting frames → record whether it works
-- The videos are posted on TikTok [@mugi_ai_lab](https://www.tiktok.com/@mugi_ai_lab) / Instagram [@mugi.muse_lab](https://www.instagram.com/mugi.muse_lab)
+- The videos are posted on TikTok [@mugi_ai_lab](https://www.tiktok.com/@mugi_ai_lab)
 
 ## Prompts
 

@@ -6,7 +6,7 @@ AI動画生成プロンプト集 [apimodels/muse-video-prompts](https://github.c
 
 - 検証環境：Muse 内蔵の動画生成（単条10秒まで）
 - 検証方法：生成 → フレーム抽出で出来栄えを確認 → 採用可否を記録
-- 動画本体は TikTok [@mugi_ai_lab](https://www.tiktok.com/@mugi_ai_lab) / Instagram [@mugi.muse_lab](https://www.instagram.com/mugi.muse_lab) に投稿しています
+- 動画本体は TikTok [@mugi_ai_lab](https://www.tiktok.com/@mugi_ai_lab) に投稿しています
 
 ## 収録プロンプト
 
